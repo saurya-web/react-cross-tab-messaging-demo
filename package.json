@@ -2,6 +2,7 @@
   "name": "react-cross-tab-messaging-demo",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://saurya-web.github.io/react-cross-tab-messaging-demo",
   "dependencies": {
     "prop-types": "^15.8.1",
     "react": "^18.2.0",
